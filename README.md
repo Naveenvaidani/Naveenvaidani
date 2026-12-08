@@ -16,7 +16,7 @@
 
 ### ◈ Overview
 
-- **Education:** B.Tech in AI & Data Analytics at **SRIHER** (9.03 CGPA) & BS in Data Science and Applications at **IIT Madras**
+- **Education:** B.Tech in AI & Data Analytics at **SRIHER** 
 - **Focus Areas:** Vision-Language Model Debiasing · Clinical & Medical AI · Trust-Aware RAG · Physics-Informed ML · Real-Time C++ Audio DSP
 - **Philosophy:** First-principles implementations, open-source weights, reproducible experiments, and production-grade systems over thin API wrappers.
 

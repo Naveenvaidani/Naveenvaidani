@@ -93,7 +93,6 @@
 
 - **AI Full-Stack Web Developer Intern @ Guardian AI** *(May – Jul 2026)* — Architected RAG pipelines, vector databases, and low-latency ML/DL inference services with React/Next.js and FastAPI/Node.js.
 - **Internal Research Intern (AI in Healthcare) @ SRIHER** *(May – Jul 2025)* — Developed hybrid ResNet-ViT architectures for cervical cancer cell classification.
-- **Fellowships & Programs:** IISc ISWDP Samsung Fellow · AWS AI & ML Scholar · IBM Qiskit Global Summer School · Smart India Hackathon (SIH) 2026 Round 2 Qualifier · ISRO Bharatiya Antariksh Hackathon 2026.
 - **Leadership:** Campus Ambassador at **E-Cell, IIT Bombay** · Former **Google Campus Ambassador**.
 
 ---
